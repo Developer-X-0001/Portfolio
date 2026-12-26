@@ -1,0 +1,76 @@
+:root {
+  --navy: #0f172a;
+  --ink: #172033;
+  --accent: #60a5fa;
+  --surface: #f1f5f9;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--ink);
+  line-height: 1.65;
+}
+
+.navbar.bg-dark, #contact.bg-dark, footer.bg-dark {
+  background-color: var(--navy) !important;
+}
+
+#about.bg-dark {
+  background: radial-gradient(ellipse at 90% 15%, #233e68 0%, transparent 55%), var(--navy) !important;
+}
+
+#about h1 {
+  max-width: 18ch;
+  font-size: clamp(2.6rem, 5vw, 4.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+}
+
+#about .lead {
+  max-width: 62ch;
+  color: #cbd5e1;
+}
+
+#about .row .display-6 {
+  color: var(--accent);
+}
+
+.bg-light {
+  background-color: var(--surface) !important;
+}
+
+section h2 {
+  letter-spacing: -0.025em;
+}
+
+#projects .card {
+  border: 1px solid #dbe4ef !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#projects .container > .card {
+  border-left: 5px solid #2563eb !important;
+}
+
+#projects .row .card-body {
+  padding: 1.5rem;
+}
+
+@media (hover: hover) {
+  #projects .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px #0f172a15 !important;
+  }
+}
+
+#contact a {
+  color: #bfdbfe;
+}
+
+footer {
+  color: #94a3b8 !important;
+}
+
